@@ -9,6 +9,7 @@ package labuiiproductmanagergitlab;
  * @author Franco
  */
 public class Producto {
+
     private String nombre;
     private double precio;
 
@@ -16,8 +17,12 @@ public class Producto {
         this.nombre = nombre;
         this.precio = precio;
     }
-    public void mostrarInformacion(){
-        System.out.println("Producto: "+ nombre);
-        System.out.println("Precio: $"+ precio);
+
+    public void mostrarInformacion() {
+        System.out.println("Producto: " + nombre);
+        System.out.println("Precio: $" + precio);
+    }
+    public double calcularDescuento(double porcentaje){
+        return precio -(precio * porcentaje / 100);
     }
 }
